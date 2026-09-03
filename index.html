@@ -1,9 +1,70 @@
 <!DOCTYPE html>
-<html lang="pt-br"> 
+<html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>receita de bolo</title>
+    <meta name="description" content="Receita de bolo de cenoura com cobertura de chocolate.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <title>Bolo de cenoura | Receita de família</title>
+</head>
+<body>
+<header class="topbar">
+    <a class="brand" href="#topo" aria-label="Página inicial">casa<span>&</span>calda</a>
+    <nav aria-label="Navegação principal">
+        <a href="#ingredientes">Ingredientes</a>
+        <a href="#preparo">Preparo</a>
+        <button class="print-button" type="button" id="print-button" title="Imprimir receita" aria-label="Imprimir receita">↗ <span>imprimir</span></button>
+    </nav>
+</header>
+<main id="topo">
+    <section class="hero" aria-labelledby="titulo">
+        <div class="hero-copy">
+            <p class="eyebrow">receita de família <span>•</span> 45 min</p>
+            <h1 id="titulo">Bolo de<br><em>cenoura</em></h1>
+            <p class="intro">Macio, dourado e coberto por uma calda de chocolate que escorre devagar. O tipo de bolo que perfuma a casa inteira.</p>
+            <div class="recipe-meta"><div><strong>01</strong><span>bolo médio</span></div><div><strong>fácil</strong><span>nível</span></div><div><strong>10</strong><span>fatias</span></div></div>
+        </div>
+        <div class="hero-image" role="img" aria-label="Bolo de cenoura com cobertura de chocolate sobre uma mesa clara"></div>
+    </section>
+    <section class="recipe-layout">
+        <aside class="ingredients card" id="ingredientes">
+            <div class="section-heading"><div><p class="eyebrow">o que você vai precisar</p><h2>Ingredientes</h2></div><div class="servings"><button type="button" id="decrease" aria-label="Diminuir porções">−</button><span><strong id="servings-value">10</strong> porções</span><button type="button" id="increase" aria-label="Aumentar porções">+</button></div></div>
+            <h3>Massa</h3>
+            <ul class="ingredient-list">
+                <li><label><input type="checkbox"><span class="checkmark"></span><span><b data-base="3">3</b> cenouras médias picadas</span></label></li>
+                <li><label><input type="checkbox"><span class="checkmark"></span><span><b data-base="3">3</b> ovos</span></label></li>
+                <li><label><input type="checkbox"><span class="checkmark"></span><span><b data-base="1">1</b> xícara de óleo</span></label></li>
+                <li><label><input type="checkbox"><span class="checkmark"></span><span><b data-base="2">2</b> xícaras de farinha de trigo</span></label></li>
+                <li><label><input type="checkbox"><span class="checkmark"></span><span><b data-base="2">2</b> xícaras de açúcar</span></label></li>
+                <li><label><input type="checkbox"><span class="checkmark"></span><span><b data-base="1">1</b> colher de sopa de fermento</span></label></li>
+            </ul>
+            <h3>Calda</h3>
+            <ul class="ingredient-list">
+                <li><label><input type="checkbox"><span class="checkmark"></span><span><b data-base="4">4</b> colheres de sopa de chocolate em pó</span></label></li>
+                <li><label><input type="checkbox"><span class="checkmark"></span><span><b data-base="2">2</b> colheres de sopa de manteiga</span></label></li>
+                <li><label><input type="checkbox"><span class="checkmark"></span><span><b data-base="0.5">½</b> xícara de leite</span></label></li>
+            </ul>
+            <p class="tip">Dica: escolha cenouras firmes e bem alaranjadas para uma massa mais saborosa.</p>
+        </aside>
+        <section class="steps" id="preparo" aria-labelledby="preparo-titulo">
+            <div class="section-heading"><div><p class="eyebrow">agora, mãos à obra</p><h2 id="preparo-titulo">Modo de preparo</h2></div><span class="temperature">forno a 180°C</span></div>
+            <ol class="step-list">
+                <li><span class="step-number">01</span><div><h3>Prepare a forma</h3><p>Preaqueça o forno a 180°C. Unte uma forma com furo no meio e polvilhe farinha.</p></div></li>
+                <li><span class="step-number">02</span><div><h3>Bata os líquidos</h3><p>No liquidificador, bata as cenouras, os ovos e o óleo até obter um creme liso e uniforme.</p></div></li>
+                <li><span class="step-number">03</span><div><h3>Junte os secos</h3><p>Transfira para uma tigela e misture o açúcar e a farinha aos poucos. Por último, incorpore o fermento.</p></div></li>
+                <li><span class="step-number">04</span><div><h3>Asse e finalize</h3><p>Despeje na forma e asse por 35 minutos, ou até o palito sair limpo. Cubra ainda morno com a calda.</p></div></li>
+            </ol>
+            <div class="callout"><span class="callout-icon">✦</span><p><strong>O segredo da calda</strong><br>Despeje a cobertura enquanto ela ainda está quente. Assim, ela entra nas pequenas rachaduras do bolo.</p></div>
+        </section>
+    </section>
+</main>
+<footer><span>feito para repetir</span><span>casa<span>&</span>calda · 2024</span></footer>
+</body>
+</html>
 </head>
 <body>
 <header>receita de bolo de cenoura</header> 
